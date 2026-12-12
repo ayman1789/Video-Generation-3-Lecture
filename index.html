@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صناعة الفيديو بالذكاء الاصطناعي</title>
+<meta name="claude:search" content="صفحة محاضرة عربية عن صناعة الفيديو بالذكاء الاصطناعي: أسرار الفيديو الناجح، أسلوب الشخصيات الصغيرة، فيديوهات المؤثرات المجسمة، فيديو وجهة النظر، تقنية الإطار الأول والأخير، والفيديوهات الطويلة. فيها رسومات هندسية وبرومبتات جاهزة للنسخ بخلفية بنفسجية داكنة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#160c2e;--bg2:#211344;--card:#2a1856;--ink:#f4efff;--mut:#c4b5ea;--p:#8b4dff;--l:#c9b3ff;--y:#ffcf3d;--line:#3d2a72}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Cairo,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.2;margin:0 0 .4em;font-weight:900}
+h2{font-size:clamp(28px,4.4vw,46px)}h3{font-size:21px;font-weight:800}
+p{margin:0 0 1em;max-width:70ch}
+a{color:var(--y)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.en{display:block;direction:ltr;text-align:right;font-size:14px;color:var(--l);font-weight:600;letter-spacing:.2px}
+.lead{font-size:19px;color:var(--mut)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.tag{display:inline-block;background:var(--p);color:#fff;border-radius:999px;padding:2px 14px;font-size:14px;font-weight:700;margin:0 0 10px}
+pre,.scroll{overflow-x:auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800}
+.logo img{width:62px;height:62px;border-radius:50%;object-fit:cover;background:#fff}
+.badge{width:62px;height:62px;border-radius:50%;background:var(--p);display:none;place-items:center;font-weight:900;font-size:20px;color:#fff;direction:ltr}
+.hero{background:var(--bg2);border-top:0;padding:0 0 60px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,60px);line-height:1.1}
+.hero h1 span{color:var(--y)}
+.who{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.who b{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-weight:700;font-size:15px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hgrid{grid-template-columns:1fr}}
+</style>
+<header class="hero">
+ <div class="w">
+  <div class="top">
+   <div class="logo">
+    <img src="data:image/jpeg;base64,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" alt="شعار أكاديمية Ai Smart" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+    <span class="badge">AiS</span>
+    <span>أكاديمية<span class="en">Ai Smart Academy</span></span>
+   </div>
+   <span class="tag">محاضرة عملية</span>
+  </div>
+  <div class="hgrid">
+   <div>
+    <h1>صناعة الفيديو<br><span>بالذكاء الاصطناعي</span></h1>
+    <span class="en">AI Video Generation</span>
+    <p class="lead" style="margin-top:16px">من سؤال «إيه أسرار الفيديو الناجح؟» لحد ما تعمل بإيدك فيديو بأسلوب الشخصيات الصغيرة، والمؤثرات المجسمة، ووجهة النظر، والإطار الأول والأخير، وفي الآخر فيديو طويل كامل بالمهارات الجاهزة.</p>
+    <div class="who"><b>د. أيمن القاضي</b><b>مدرب معتمد في الذكاء الاصطناعي</b></div>
+   </div>
+   <svg viewBox="0 0 560 440" role="img" aria-label="رسم هندسي: شاشة فيديو عملاقة وشخصيات صغيرة بتشتغل حواليها">
+    <rect x="0" y="0" width="560" height="440" rx="28" fill="#2a1856"/>
+    <circle cx="470" cy="80" r="120" fill="#8b4dff" opacity=".35"/>
+    <polygon points="0,440 0,300 180,440" fill="#ffcf3d" opacity=".9"/>
+    <!-- film strip -->
+    <g transform="rotate(-8 280 120)">
+     <rect x="40" y="70" width="480" height="90" fill="#0f0822"/>
+     <g fill="#f4efff" opacity=".85"><rect x="56" y="78" width="16" height="10"/><rect x="96" y="78" width="16" height="10"/><rect x="136" y="78" width="16" height="10"/><rect x="176" y="78" width="16" height="10"/><rect x="216" y="78" width="16" height="10"/><rect x="256" y="78" width="16" height="10"/><rect x="296" y="78" width="16" height="10"/><rect x="336" y="78" width="16" height="10"/><rect x="376" y="78" width="16" height="10"/><rect x="416" y="78" width="16" height="10"/><rect x="456" y="78" width="16" height="10"/><rect x="496" y="78" width="16" height="10"/>
+     <rect x="56" y="142" width="16" height="10"/><rect x="96" y="142" width="16" height="10"/><rect x="136" y="142" width="16" height="10"/><rect x="176" y="142" width="16" height="10"/><rect x="216" y="142" width="16" height="10"/><rect x="256" y="142" width="16" height="10"/><rect x="296" y="142" width="16" height="10"/><rect x="336" y="142" width="16" height="10"/><rect x="376" y="142" width="16" height="10"/><rect x="416" y="142" width="16" height="10"/><rect x="456" y="142" width="16" height="10"/><rect x="496" y="142" width="16" height="10"/></g>
+     <rect x="60" y="94" width="96" height="42" fill="#8b4dff"/><rect x="170" y="94" width="96" height="42" fill="#c9b3ff"/><rect x="280" y="94" width="96" height="42" fill="#ffcf3d"/><rect x="390" y="94" width="110" height="42" fill="#8b4dff"/>
+    </g>
+    <!-- giant phone -->
+    <rect x="200" y="170" width="170" height="250" rx="24" fill="#0f0822" stroke="#c9b3ff" stroke-width="4"/>
+    <rect x="214" y="188" width="142" height="214" rx="12" fill="#8b4dff"/>
+    <circle cx="285" cy="295" r="40" fill="#ffcf3d"/>
+    <polygon points="274,275 274,315 306,295" fill="#160c2e"/>
+    <!-- ladder -->
+    <g stroke="#f4efff" stroke-width="3"><line x1="400" y1="420" x2="360" y2="250"/><line x1="420" y1="420" x2="380" y2="250"/><line x1="394" y1="395" x2="414" y2="395"/><line x1="388" y1="365" x2="408" y2="365"/><line x1="381" y1="335" x2="401" y2="335"/><line x1="374" y1="305" x2="394" y2="305"/><line x1="367" y1="275" x2="387" y2="275"/></g>
+    <!-- tiny people -->
+    <g fill="#f4efff">
+     <circle cx="378" cy="258" r="6"/><rect x="372" y="265" width="12" height="20" rx="4"/>
+     <circle cx="150" cy="380" r="7"/><rect x="143" y="388" width="14" height="24" rx="4"/>
+     <circle cx="120" cy="388" r="6"/><rect x="114" y="395" width="12" height="20" rx="4" fill="#ffcf3d"/>
+     <circle cx="470" cy="384" r="7"/><rect x="463" y="392" width="14" height="24" rx="4" fill="#c9b3ff"/>
+     <circle cx="500" cy="392" r="6"/><rect x="494" y="399" width="12" height="18" rx="4"/>
+    </g>
+    <rect x="96" y="402" width="70" height="16" fill="#c9b3ff"/>
+    <line x1="0" y1="420" x2="560" y2="420" stroke="#c9b3ff" stroke-width="3"/>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<!-- ============ NAV ============ -->
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding:10px 20px;max-width:1240px;margin:0 auto;white-space:nowrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:8px 14px;border-radius:999px;background:var(--card)}
+nav a:hover,nav a:focus-visible{background:var(--p);outline:none}
+@media(max-width:900px){nav{position:static}}
+</style>
+<nav><div class="scroll">
+ <a href="#secrets">أسرار الفيديو الناجح</a>
+ <a href="#workflow">خط الإنتاج</a>
+ <a href="#tiny">الشخصيات الصغيرة</a>
+ <a href="#cgi">المؤثرات المجسمة</a>
+ <a href="#pov">وجهة النظر</a>
+ <a href="#flf">الإطار الأول والأخير</a>
+ <a href="#long">الفيديوهات الطويلة</a>
+</div></nav>
+
+<!-- ============ 1. SECRETS ============ -->
+<style>
+.q{background:var(--p);border-radius:22px;padding:28px;margin:22px 0 34px}
+.q small{display:block;font-weight:700;color:#e9ddff}
+.q p{font-size:clamp(20px,2.6vw,26px);font-weight:800;margin:6px 0 0;max-width:none}
+.secrets{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.s{display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;align-items:start}
+.s svg{width:54px;height:54px}
+.s h3{margin-bottom:6px}
+.s p{margin:0 0 .5em;font-size:16px;color:var(--mut)}
+.s ul{margin:0;padding-inline-start:18px;font-size:16px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:14px}
+.rule{margin-top:34px;border:2px solid var(--y);border-radius:22px;padding:26px;font-size:clamp(20px,2.6vw,28px);font-weight:900;text-align:center}
+.rule em{color:var(--y);font-style:normal}
+</style>
+<section id="secrets">
+ <div class="w">
+  <span class="tag">الجزء الأول</span>
+  <h2>أسرار الفيديو الناجح</h2>
+  <div class="q">
+   <small>السؤال</small>
+   <p>من وجهة نظر مخرج سينمائي وخبير في خوارزميات فيسبوك ويوتيوب وإنستجرام: إيه أسرار الفيديو الناجح؟</p>
+  </div>
+  <div class="secrets">
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><path d="M14 16v12a13 13 0 0 0 26 0V16h-8v12a5 5 0 0 1-10 0V16z" fill="#ffcf3d"/></svg>
+    <div><h3>١. الهوك: أول ثلاث ثواني</h3>
+    <p>المشاهد بيقرر في أول ثانيتين أو تلاتة يكمّل ولا يقلّب. والهوك له أكتر من نوع:</p>
+    <div class="chips"><span>حل مشكلة</span><span>الفضول</span><span>الصدمة أو الرقم الغريب</span><span>السؤال</span><span>الصراع</span><span>الهوك البصري</span></div></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><rect x="10" y="30" width="7" height="14" fill="#ffcf3d"/><rect x="20" y="22" width="7" height="22" fill="#ffcf3d"/><rect x="30" y="14" width="7" height="30" fill="#ffcf3d"/><rect x="40" y="26" width="5" height="18" fill="#c9b3ff"/></svg>
+    <div><h3>٢. الإيقاع والاحتفاظ بالمشاهد</h3>
+    <p>مدة المشاهدة ونسبة اللي بيكمّلوا الفيديو هما المقياس الأول عند المنصات التلاتة.</p>
+    <ul><li>غيّر اللقطة أو الزاوية كل ثانيتين لتلاتة</li><li>حط حاجة تكسر الملل: صوت أو حركة أو كتابة</li><li>افتح سؤال في الأول وأجّل إجابته للآخر</li><li>قصّ أي ثانية ملهاش لازمة</li></ul></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><path d="M10 14h16v28H10zM28 14h16v28H28z" fill="#f4efff"/><path d="M27 14v28" stroke="#ffcf3d" stroke-width="3"/></svg>
+    <div><h3>٣. السرد القصصي</h3>
+    <p>الناس بتفتكر القصة أكتر من المعلومة لوحدها. أبسط شكل للقصة: مشكلة، ثم صراع أو محاولة، وفي الآخر حل أو مفاجأة.</p></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><path d="M27 42 12 27a8 8 0 0 1 15-9 8 8 0 0 1 15 9z" fill="#ffcf3d"/></svg>
+    <div><h3>٤. المشاعر</h3>
+    <p>الضحك أو الدهشة أو التأثر أو الحماس هما اللي بيخلّوا الناس تشارك. المعلومة من غير إحساس بتعدّي، والمعلومة اللي فيها إحساس بتتبعت لحد تاني.</p></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><polygon points="27,9 32,22 46,22 35,31 39,45 27,36 15,45 19,31 8,22 22,22" fill="#ffcf3d"/></svg>
+    <div><h3>٥. القيمة المجانية</h3>
+    <p>قدّم معلومة تهم الناس ببلاش. الفيديو اللي فيه قيمة بيتحفظ وبيتبعت، والحفظ والإرسال من أقوى الإشارات عند الخوارزمية.</p></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><circle cx="27" cy="27" r="16" fill="none" stroke="#f4efff" stroke-width="4"/><circle cx="27" cy="27" r="8" fill="none" stroke="#f4efff" stroke-width="4"/><circle cx="27" cy="27" r="3" fill="#ffcf3d"/></svg>
+    <div><h3>٦. ارتباط الفيديو بمجال الصفحة</h3>
+    <p>لو صفحتك عن الذكاء الاصطناعي، يبقى الفيديو عن الذكاء الاصطناعي أو عن شغلك. الثبات ده بيعرّف الخوارزمية مين جمهورك، فتوصّل الفيديو للناس المهتمة فعلاً.</p></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><polyline points="8,40 20,28 28,34 44,14" fill="none" stroke="#ffcf3d" stroke-width="5" stroke-linejoin="round"/><polygon points="36,12 46,12 46,22" fill="#ffcf3d"/></svg>
+    <div><h3>٧. الترند المناسب</h3>
+    <p>اركب الترند بس لو مناسب لمحتوى صفحتك، والصوت الرايج بيساعد خصوصاً على إنستجرام. وجنبه اعمل محتوى دائم يفضل مفيد شهور مش أيام.</p></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><path d="M27 8 44 15v12c0 10-7 17-17 20C17 44 10 37 10 27V15z" fill="#f4efff"/><polyline points="19,27 25,33 36,21" fill="none" stroke="#8b4dff" stroke-width="5"/></svg>
+    <div><h3>٨. الأصالة</h3>
+    <p>اعمل محتوى بتاعك انت. فيسبوك وإنستجرام بيقللوا وصول المحتوى المنقول أو اللي عليه علامة مائية من منصة تانية. والفيديو العفوي الصادق كتير بيكسب الفيديو المتلمّع زيادة عن اللزوم.</p></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><rect x="21" y="9" width="12" height="22" rx="6" fill="#f4efff"/><path d="M15 26a12 12 0 0 0 24 0M27 38v7" fill="none" stroke="#ffcf3d" stroke-width="4"/></svg>
+    <div><h3>٩. الجودة اللي بتفرق فعلاً</h3>
+    <p>الخوارزمية مش بتكافئ جودة السينما، لكن في حاجات مينفعش تتساب:</p>
+    <ul><li>صوت واضح</li><li>كتابة على الشاشة، لأن ناس كتير بتتفرج والصوت مقفول</li><li>معلومة صح من غير أخطاء</li><li>منتج متقدّم بشكل محترم</li></ul></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><rect x="10" y="12" width="16" height="30" rx="4" fill="#f4efff"/><rect x="30" y="18" width="16" height="18" rx="4" fill="#ffcf3d"/></svg>
+    <div><h3>١٠. الشكل المناسب لكل منصة</h3>
+    <ul><li><b>فيسبوك وإنستجرام:</b> الريلز الطولي بيوصل لناس برّه متابعينك</li><li><b>يوتيوب:</b> الشورتس بيجيب مشاهدين جداد، والطويل بيبني ثقة. والصورة المصغرة والعنوان هما البوابة الأولى</li><li><b>الريلز:</b> خلّي النهاية توصل بالبداية علشان يتعاد أكتر من مرة</li></ul></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><polygon points="8,26 46,10 34,46 26,30" fill="#ffcf3d"/><line x1="26" y1="30" x2="46" y2="10" stroke="#8b4dff" stroke-width="3"/></svg>
+    <div><h3>١١. دعوة واحدة واضحة للتفاعل</h3>
+    <p>اطلب حاجة واحدة بس في الآخر، ويكون ليها سبب. الأقوى: «ابعته لصاحبك اللي بيذاكر» أو «احفظه علشان ترجعله». وابعد عن «اكتب تعليق» من غير سبب، لأن فيسبوك ممكن يعتبرها استجداء للتفاعل ويقلّل الوصول.</p></div>
+   </div>
+   <div class="card s">
+    <svg viewBox="0 0 54 54"><rect width="54" height="54" rx="14" fill="#8b4dff"/><circle cx="24" cy="24" r="12" fill="none" stroke="#f4efff" stroke-width="5"/><line x1="33" y1="33" x2="44" y2="44" stroke="#ffcf3d" stroke-width="6" stroke-linecap="round"/></svg>
+    <div><h3>١٢. الاستمرارية والتحليل</h3>
+    <p>انشر بانتظام، وبعد كل فيديو بص على الإحصائيات: الناس بتقفل عند أنهي ثانية؟ وأنهي فيديو اتبعت أكتر؟ وصلّح ده في اللي بعده.</p></div>
+   </div>
+  </div>
+  <div class="rule">الخوارزمية مش بتحب نوع معيّن من الفيديو.<br>هي بتحب الفيديو اللي الناس <em>بتكمّله</em> و<em>بتبعته</em> لغيرها.</div>
+ </div>
+</section>
+
+<!-- ============ 2. WORKFLOW ============ -->
+<style>
+#workflow{background:var(--bg2)}
+.flow{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));counter-reset:f}
+.flow li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px 16px;counter-increment:f}
+.flow li::before{content:counter(f,arabic-indic);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--y);color:var(--bg);font-weight:900;margin-bottom:10px}
+.flow li:last-child{background:var(--p)}
+.flow b{display:block;font-size:17px}
+.flow span{font-size:14px;color:var(--mut)}
+.flow li:last-child span{color:#efe6ff}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.tools div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-weight:700}
+</style>
+<section id="workflow">
+ <div class="w">
+  <span class="tag">الطريقة اللي هنمشي بيها في كل الأساليب</span>
+  <h2>خط الإنتاج: من الفكرة للفيديو</h2>
+  <p class="lead">كل أسلوب هنشرحه النهارده بيمشي على نفس الخطوات السبعة. اللي بيتغير بس هو الستايل والبرومبت.</p>
+  <ol class="flow">
+   <li><b>الفكرة</b><span>المعلومة أو المنتج أو المشروع اللي عايز تعرضه</span></li>
+   <li><b>التغذية البصرية</b><span>تدوّر على بنترست وتختار الستايل اللي عاجبك</span></li>
+   <li><b>تعريف الستايل</b><span>ترفع الصورة لشات جي بي تي أو جيميناي وتعرّفه الستايل</span></li>
+   <li><b>صورة بالمرجع</b><span>يعمل صورة لفكرتك بنفس الستايل</span></li>
+   <li><b>البرومبت</b><span>تكتبه بنفسك أو تستعين بكلود</span></li>
+   <li><b>التحريك</b><span>ترفع الصورة على فلو وتحرّكها</span></li>
+   <li><b>لمستك الأخيرة</b><span>تراجع وتعدّل. القرار النهائي ليك انت</span></li>
+  </ol>
+  <div class="tools">
+   <div>بنترست<span class="en">Pinterest</span></div>
+   <div>شات جي بي تي<span class="en">ChatGPT</span></div>
+   <div>جيميناي<span class="en">Gemini</span></div>
+   <div>كلود وإضافته على المتصفح<span class="en">Claude + Chrome extension</span></div>
+   <div>فلو<span class="en">Google Flow</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ PROMPT BLOCK STYLE ============ -->
+<style>
+.pr{background:#0f0822;border:1px solid var(--line);border-radius:16px;margin:14px 0;overflow:hidden}
+.pr header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 14px;background:var(--card);font-weight:700;font-size:15px}
+.pr button{font:700 14px Cairo,sans-serif;background:var(--y);color:var(--bg);border:0;border-radius:10px;padding:0 16px;min-height:40px;cursor:pointer}
+.pr button:focus-visible{outline:3px solid var(--l)}
+.pr pre{margin:0;padding:16px;direction:ltr;text-align:left;white-space:pre-wrap;font:15px/1.6 ui-monospace,Consolas,monospace;color:#eae2ff}
+.pr pre.ar{direction:rtl;text-align:right;font-family:Cairo,sans-serif}
+.two{display:grid;gap:28px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.two svg{width:100%;height:auto;display:block;border-radius:22px}
+.eh{direction:ltr;text-align:right;margin-bottom:4px}
+.ar-sub{display:block;font-size:clamp(18px,2.4vw,24px);font-weight:800;color:var(--y)}
+.tip{border-inline-start:5px solid var(--y);background:var(--card);border-radius:12px;padding:14px 18px;margin:16px 0}
+.tip b{color:var(--y)}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+
+<!-- ============ 3. TINY FIGURES ============ -->
+<section id="tiny">
+ <div class="w">
+  <span class="tag">الأسلوب الأول</span>
+  <h2 class="eh">Tiny Figures · Little People</h2>
+  <span class="ar-sub">فيديوهات الشخصيات الصغيرة</span>
+  <div class="two" style="margin-top:22px">
+   <div>
+    <p>الفكرة إنك تعرض المنتج أو المعلومة بتاعتك وكأنها عملاقة، وحواليها ناس صغيرين جداً بيشتغلوا عليها: بيطلعوا سلالم، وبيشيلوا صناديق، وبيدهنوا، وبيفحصوا بعدسة مكبرة. الأسلوب ده بيشد العين من أول لقطة لأنه غريب ولطيف في نفس الوقت، فهو هوك بصري جاهز.</p>
+    <h3>الخطوات</h3>
+    <ol>
+     <li><b>الفكرة:</b> حدد هتعرض إيه. منتج، أو معلومة، أو مشروعك.</li>
+     <li><b>التغذية البصرية:</b> ادخل بنترست ودوّر على الستايل، واحفظ الصورة اللي عاجباك.</li>
+     <li><b>مش عارف اسم الستايل؟</b> ارفع أي صورة عاجباك للذكاء الاصطناعي واسأله اسمه إيه، علشان تعرف تدوّر عليه.</li>
+     <li><b>صورة بالمرجع:</b> ارفع صورة بنترست وخلّيه ياخدها مرجع، ويعمل صورة لفكرتك بنفس الستايل.</li>
+     <li><b>التحريك:</b> خد الصورة لفلو واكتب برومبت الحركة.</li>
+    </ol>
+   </div>
+   <svg viewBox="0 0 520 460" role="img" aria-label="رسم: لابتوب عملاق وشخصيات صغيرة بتبني عليه">
+    <rect width="520" height="460" fill="#2a1856"/>
+    <rect x="0" y="360" width="520" height="100" fill="#c9b3ff"/>
+    <polygon points="90,360 430,360 470,392 50,392" fill="#0f0822"/>
+    <rect x="110" y="110" width="300" height="250" rx="14" fill="#0f0822"/>
+    <rect x="126" y="126" width="268" height="218" rx="8" fill="#8b4dff"/>
+    <rect x="150" y="160" width="140" height="18" rx="4" fill="#ffcf3d"/>
+    <rect x="150" y="192" width="210" height="12" rx="4" fill="#e3d6ff"/>
+    <rect x="150" y="214" width="180" height="12" rx="4" fill="#e3d6ff"/>
+    <circle cx="300" cy="280" r="34" fill="#ffcf3d"/><polygon points="290,262 290,298 318,280" fill="#160c2e"/>
+    <!-- ladder on screen -->
+    <g stroke="#f4efff" stroke-width="3"><line x1="440" y1="392" x2="396" y2="190"/><line x1="458" y1="392" x2="414" y2="190"/><line x1="430" y1="350" x2="448" y2="350"/><line x1="421" y1="310" x2="439" y2="310"/><line x1="412" y1="270" x2="430" y2="270"/><line x1="403" y1="230" x2="421" y2="230"/></g>
+    <g fill="#f4efff">
+     <circle cx="412" cy="200" r="6"/><rect x="406" y="207" width="12" height="18" rx="4" fill="#ffcf3d"/>
+     <circle cx="70" cy="410" r="7"/><rect x="63" y="418" width="14" height="22" rx="4"/>
+     <rect x="84" y="420" width="26" height="20" fill="#ffcf3d"/>
+     <circle cx="200" cy="408" r="6"/><rect x="194" y="415" width="12" height="20" rx="4" fill="#8b4dff"/>
+     <circle cx="226" cy="412" r="6"/><rect x="220" y="419" width="12" height="18" rx="4"/>
+     <rect x="186" y="432" width="60" height="6" fill="#0f0822"/>
+     <circle cx="480" cy="414" r="6"/><rect x="474" y="421" width="12" height="18" rx="4" fill="#ffcf3d"/>
+     <circle cx="160" cy="150" r="5"/><rect x="155" y="156" width="10" height="14" rx="3"/>
+     <line x1="166" y1="160" x2="196" y2="166" stroke="#f4efff" stroke-width="2"/>
+    </g>
+    <circle cx="470" cy="70" r="40" fill="#ffcf3d" opacity=".9"/>
+   </svg>
+  </div>
+
+  <div class="tip"><b>البرومبت الأول:</b> لو مش عارف اسم الستايل، ارفع الصورة واكتب:</div>
+  <div class="pr"><header>معرفة اسم الستايل <button type="button" class="cp">انسخ</button></header>
+<pre class="ar">إيه اسم الستايل الفني للصورة دي؟
+اوصف لي خصائصه (الإضاءة، الألوان، زاوية الكاميرا، الخامات)،
+واديني ٥ كلمات بحث بالإنجليزي أدوّر بيها عليه في بنترست.</pre></div>
+
+  <div class="pr"><header>صورة بالمرجع: لابتوب عملاق وشخصيات صغيرة <button type="button" class="cp">انسخ</button></header>
+<pre>Use the attached image as a STYLE reference only.
+Create a miniature "tiny people" diorama: a giant open laptop on a clean wooden desk,
+the screen shows a big yellow play button. Dozens of tiny 1:87-scale human figures
+work around it: some climb a ladder to the screen, some carry a film strip,
+some paint the keyboard purple, one inspects the screen with a magnifying glass.
+Macro photography, shallow depth of field, soft warm studio light,
+hyper-detailed, realistic textures, vertical 9:16. No text.</pre></div>
+
+  <div class="pr"><header>برومبت التحريك في فلو (١٠ ثواني) <button type="button" class="cp">انسخ</button></header>
+<pre>Vertical 9:16, one continuous 10-second shot. Slow macro dolly-in across the miniature scene.
+0-3s: tiny workers push a film strip on a small rail toward the giant laptop.
+3-7s: one worker climbs the ladder and presses the giant play button.
+7-10s: the screen lights up purple, the workers cheer and throw tiny confetti.
+Keep the figures' scale, faces and style exactly as in the image.
+Sound: tiny footsteps, ladder creaks, a click, small cheers. No music, no text.</pre></div>
+
+  <div class="tip"><b>كلود جنبك وانت شغال:</b> سيب إضافة كلود مفتوحة في المتصفح جنب فلو، واطلب منه يكتب أو يعدّل البرومبت وانت شايف النتيجة. بس افتكر: <b>اللمسة الأخيرة لازم تكون ليك انت.</b> راجع كل لقطة كمخرج، ولو فيها غلط في الحركة أو الكلام، عدّل البرومبت واعمل اللقطة تاني.</div>
+ </div>
+</section>
+
+<!-- ============ 4. CGI ============ -->
+<section id="cgi" style="background:var(--bg2)">
+ <div class="w">
+  <span class="tag">الأسلوب التاني</span>
+  <h2 class="eh">CGI Videos</h2>
+  <span class="ar-sub">فيديوهات المؤثرات المجسمة بالكمبيوتر</span>
+  <div class="two" style="margin-top:22px">
+   <svg viewBox="0 0 520 440" role="img" aria-label="رسم: علبة منتج عملاقة طالعة من واجهة عمارة">
+    <rect width="520" height="440" fill="#ffcf3d"/>
+    <rect x="0" y="330" width="520" height="110" fill="#160c2e"/>
+    <rect x="70" y="60" width="200" height="270" fill="#2a1856"/>
+    <rect x="290" y="120" width="170" height="210" fill="#3d2a72"/>
+    <g fill="#c9b3ff" opacity=".6"><rect x="92" y="84" width="34" height="26"/><rect x="146" y="84" width="34" height="26"/><rect x="200" y="84" width="34" height="26"/><rect x="92" y="130" width="34" height="26"/><rect x="92" y="176" width="34" height="26"/><rect x="92" y="222" width="34" height="26"/><rect x="310" y="144" width="30" height="24"/><rect x="360" y="144" width="30" height="24"/><rect x="410" y="144" width="30" height="24"/><rect x="310" y="190" width="30" height="24"/><rect x="410" y="240" width="30" height="24"/></g>
+    <!-- giant tube bursting out -->
+    <g transform="rotate(-18 260 200)">
+     <rect x="170" y="150" width="230" height="90" rx="20" fill="#8b4dff"/>
+     <rect x="400" y="168" width="40" height="54" rx="6" fill="#f4efff"/>
+     <rect x="200" y="182" width="120" height="14" rx="4" fill="#ffcf3d"/>
+     <rect x="200" y="204" width="80" height="10" rx="4" fill="#e3d6ff"/>
+    </g>
+    <g fill="#160c2e"><polygon points="150,180 132,170 140,196"/><polygon points="160,240 138,250 150,262"/><polygon points="250,300 240,322 262,312"/></g>
+    <g fill="#f4efff"><circle cx="120" cy="352" r="6"/><rect x="114" y="359" width="12" height="20" rx="4"/><circle cx="400" cy="356" r="6"/><rect x="394" y="363" width="12" height="20" rx="4" fill="#ffcf3d"/></g>
+   </svg>
+   <div>
+    <p>فيديوهات المؤثرات المجسمة هي اللي بتشوف فيها منتج عملاق طالع من عمارة، أو ماشي في الشارع، أو داخل في البحر، بشكل واقعي جداً كأنه إعلان حقيقي في الشارع. الأسلوب ده بيعمل دهشة، والدهشة من أقوى أسباب المشاركة.</p>
+    <h3>بنفس الطريقة بالظبط</h3>
+    <ol>
+     <li>تغذية بصرية من بنترست، ودوّر على إعلانات المؤثرات المجسمة.</li>
+     <li>ارفع الصورة المرجعية للذكاء الاصطناعي، وخلّيه يعمل صورة لمنتجك بنفس الستايل.</li>
+     <li>حرّك الصورة في فلو، أو في أي أداة تانية.</li>
+    </ol>
+    <div class="tip"><b>ليه فلو؟</b> هنشتغل في المحاضرة دي على فلو لأنه الأوفر اقتصادياً. وكل الأمثلة هنا لقطات لحد ١٠ ثواني.</div>
+   </div>
+  </div>
+
+  <div class="pr"><header>صورة بالمرجع: منتج عملاق على الكورنيش <button type="button" class="cp">انسخ</button></header>
+<pre>Use the attached image as a STYLE reference only.
+Hyper-realistic CGI out-of-home ad: a giant purple skincare tube bursting out of
+the facade of an old building on the Alexandria corniche, concrete cracks and dust
+around it, tiny real pedestrians and cars below looking up in surprise.
+Golden-hour light, Mediterranean sea in the background, photoreal, cinematic,
+shot on a 24mm lens from street level, vertical 9:16. No text, no logos.</pre></div>
+
+  <div class="pr"><header>برومبت التحريك في فلو (١٠ ثواني) <button type="button" class="cp">انسخ</button></header>
+<pre>Vertical 9:16, one continuous 10-second shot, photoreal CGI.
+0-3s: calm street-level view, people walking, the building looks normal.
+3-6s: the wall cracks and the giant tube slowly pushes out of the facade, dust falls.
+6-10s: the cap pops open and a wave of white cream flows down like a waterfall;
+the camera tilts up to reveal the whole tube against the golden sky.
+Sound: city ambience, deep cracking, a heavy pop, liquid rush, gasps. No music, no text.</pre></div>
+ </div>
+</section>
+
+<!-- ============ 5. POV ============ -->
+<style>
+.pov{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));margin-top:20px}
+.vo{background:var(--p);border-radius:12px;padding:10px 16px;font-weight:700;margin-top:6px}
+</style>
+<section id="pov">
+ <div class="w">
+  <span class="tag">الأسلوب التالت</span>
+  <h2 class="eh">POV Videos</h2>
+  <span class="ar-sub">فيديوهات وجهة النظر: البطل مش باين والكاميرا هي عينه</span>
+  <div class="two" style="margin-top:22px">
+   <div>
+    <p>في الأسلوب ده <b>البطل مش باين</b>. الكاميرا هي عينه، والمشاهد بيشوف كل حاجة كأنه هو البطل. اللي باين بس إيده أو طرف هدومه، والبطل بيحكي بصوته اللي بيحصل حواليه.</p>
+    <p>علشان ينجح لازم تجهّز برومبت فيه: مين البطل، وهو واقف فين، وشايف إيه، وإحساسه إيه، والجملة اللي هيقولها بصوته.</p>
+    <div class="tip"><b>القاعدة:</b> الكاميرا دايماً على مستوى عين البطل، وإيده أو جزء من جسمه يظهر في أسفل الكادر علشان المشاهد يحس إنه هو.</div>
+   </div>
+   <svg viewBox="0 0 520 380" role="img" aria-label="رسم: كادر بعين البطل وإيدين على سور بلكونة">
+    <rect width="520" height="380" fill="#160c2e"/>
+    <rect x="20" y="20" width="480" height="340" rx="26" fill="#2a1856"/>
+    <circle cx="380" cy="100" r="46" fill="#ffcf3d"/>
+    <polygon points="20,250 140,150 240,230 330,170 500,260 500,360 20,360" fill="#3d2a72"/>
+    <g fill="#c9b3ff"><circle cx="250" cy="240" r="9"/><rect x="242" y="250" width="16" height="30" rx="5"/></g>
+    <g stroke="#f4efff" stroke-width="6"><line x1="20" y1="300" x2="500" y2="300"/>
+     <line x1="80" y1="300" x2="80" y2="360"/><line x1="160" y1="300" x2="160" y2="360"/><line x1="360" y1="300" x2="360" y2="360"/><line x1="440" y1="300" x2="440" y2="360"/></g>
+    <path d="M150 360 v-60 a26 26 0 0 1 52 0 v60z" fill="#e8c3a0"/>
+    <path d="M318 360 v-60 a26 26 0 0 1 52 0 v60z" fill="#e8c3a0"/>
+    <g stroke="#ffcf3d" stroke-width="5" fill="none"><path d="M44 44h40M44 44v40"/><path d="M476 44h-40M476 44v40"/><path d="M44 336h40M44 336v-40"/><path d="M476 336h-40M476 336v-40"/></g>
+   </svg>
+  </div>
+
+  <div class="pov">
+   <div class="card">
+    <h3>المثال الأول: الطفل في البلكونة</h3>
+    <p>طفل صغير واقف في البلكونة كل يوم الصبح، شايف أبوه نازل الشغل، وبيقرر إنه يكبر ويبقى حاجة كبيرة.</p>
+    <div class="pr"><header>صورة البداية <button type="button" class="cp">انسخ</button></header>
+<pre>First-person POV of a 7-year-old Egyptian boy standing on an old balcony at dawn,
+his small hands gripping the iron railing at the bottom of the frame.
+Below, on a narrow Alexandria street, his father in a worn shirt carries a lunch bag
+and walks to work. Soft blue dawn light, laundry lines, warm nostalgic mood,
+camera at child's eye level, photoreal, vertical 9:16.</pre></div>
+    <div class="pr"><header>التحريك والصوت (١٠ ثواني) <button type="button" class="cp">انسخ</button></header>
+<pre>One continuous 10-second POV shot at the child's eye level.
+0-3s: the father walks down the street; the child's hands tighten on the railing.
+3-7s: the father turns, smiles and waves up; one small hand waves back into frame.
+7-10s: the father disappears around the corner; the camera slowly lifts to the sunrise.
+The child's voice-over in Egyptian Arabic, soft and determined (line below).
+Sound: morning birds, distant street, footsteps. No music.</pre></div>
+    <div class="vo">«كل يوم الصبح بشوف بابا وهو نازل الشغل… ومن النهارده قررت إني أكبر وأبقى حاجة كبيرة علشانه.»</div>
+   </div>
+   <div class="card">
+    <h3>المثال التاني: مشجّع في عز المطر</h3>
+    <p>مشجّع أهلاوي نازل في عز المطر رايح يشجّع فريقه، وبيحكي الأجواء اللي حواليه.</p>
+    <div class="pr"><header>صورة البداية <button type="button" class="cp">انسخ</button></header>
+<pre>First-person POV of a football fan walking through heavy rain in Cairo at night,
+a red scarf and his hand holding a red umbrella visible at the bottom of the frame.
+Wet asphalt reflecting red and white lights, crowds of fans in red ahead,
+stadium floodlights glowing in the distance, cinematic, photoreal, vertical 9:16.
+No logos, no text.</pre></div>
+    <div class="pr"><header>التحريك والصوت (١٠ ثواني) <button type="button" class="cp">انسخ</button></header>
+<pre>One continuous 10-second handheld POV shot, slightly shaky walking rhythm.
+0-3s: rain hits the umbrella, feet splash through puddles, fans pass by chanting.
+3-7s: he lowers the umbrella and looks up at the floodlights getting closer.
+7-10s: he reaches the stadium gate, the crowd roars, his fist rises into frame.
+The fan's voice-over in Egyptian Arabic, excited (line below).
+Sound: heavy rain, splashes, crowd chants, a huge roar. No music.</pre></div>
+    <div class="vo">«المطر ده مش هيوقفني… النهارده الأهلي ليه ماتش، وأنا لازم أكون هناك.»</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ 6. FIRST / LAST FRAME ============ -->
+<style>
+#flf{background:var(--bg2)}
+.fl{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.3fr) auto minmax(0,1fr);gap:10px;align-items:center;margin:26px 0 10px}
+.fl .f{background:var(--card);border:2px solid var(--l);border-radius:16px;padding:16px;text-align:center;font-weight:800}
+.fl .m{background:var(--p);border-color:var(--p)}
+.fl .ar{font-size:28px;color:var(--y);font-weight:900}
+.fl small{display:block;font-weight:600;color:var(--mut);font-size:14px}
+.fl .m small{color:#efe6ff}
+@media(max-width:700px){.fl{grid-template-columns:1fr}.fl .ar{transform:rotate(-90deg);text-align:center}}
+.ex{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));margin-top:26px}
+.mini{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);align-items:center;gap:6px;margin:8px 0 12px}
+.mini svg{width:100%;height:auto;border-radius:12px;display:block}
+.mini i{font-style:normal;text-align:center;color:var(--y);font-size:26px;font-weight:900}
+</style>
+<section id="flf">
+ <div class="w">
+  <span class="tag">الأسلوب الرابع</span>
+  <h2 class="eh">First Frame &amp; Last Frame</h2>
+  <span class="ar-sub">تقنية الإطار الأول والإطار الأخير</span>
+  <p class="lead" style="margin-top:14px">بتدي الأداة صورتين: صورة البداية وصورة النهاية، وتكتب في البرومبت إزاي تتحول الأولى للتانية. والذكاء الاصطناعي بيعمل كل اللي في النص.</p>
+  <div class="fl">
+   <div class="f">الإطار الأول<small>صورة البداية</small></div>
+   <div class="ar">←</div>
+   <div class="f m">برومبت الحركة<small>الذكاء الاصطناعي بيكمّل اللي في النص</small></div>
+   <div class="ar">←</div>
+   <div class="f">الإطار الأخير<small>صورة النهاية</small></div>
+  </div>
+
+  <div class="ex">
+   <!-- A logo to car -->
+   <div class="card">
+    <span class="tag">تجميع</span>
+    <h3>من اللوجو للعربية</h3>
+    <p>الإطار الأول لوجو تويوتا، والأخير عربية تويوتا كورولا. الذكاء الاصطناعي بيفكّ اللوجو لأجزاء صغيرة، وبعدين يجمّعها لحد ما تكوّن العربية. وتقدر تعمل نفس الفكرة مع الموبايلات.</p>
+    <div class="mini">
+     <svg viewBox="0 0 200 130"><rect width="200" height="130" fill="#0f0822"/><ellipse cx="100" cy="65" rx="50" ry="32" fill="none" stroke="#c9b3ff" stroke-width="7"/><ellipse cx="100" cy="65" rx="18" ry="32" fill="none" stroke="#c9b3ff" stroke-width="7"/></svg>
+     <i>←</i>
+     <svg viewBox="0 0 200 130"><rect width="200" height="130" fill="#0f0822"/><path d="M30 86h140v-16l-24-6-20-20h-56l-22 22-18 4z" fill="#8b4dff"/><circle cx="62" cy="88" r="14" fill="#f4efff"/><circle cx="140" cy="88" r="14" fill="#f4efff"/><rect x="76" y="50" width="22" height="14" fill="#c9b3ff"/><rect x="104" y="50" width="22" height="14" fill="#c9b3ff"/></svg>
+    </div>
+    <div class="pr"><header>برومبت الحركة <button type="button" class="cp">انسخ</button></header>
+<pre>Use the first image as the first frame and the second image as the last frame.
+One continuous 10-second shot in a dark studio. The chrome logo breaks apart into
+hundreds of precise mechanical parts that fly, spin and lock together:
+chassis, wheels, engine, body panels, headlights, until the complete car stands
+exactly as in the last frame. Smooth slow camera orbit, reflections on the floor.
+Sound: metallic clicks, whooshes, a final engine start. No music, no text.</pre></div>
+   </div>
+
+   <!-- B transformation -->
+   <div class="card">
+    <span class="tag">تحوّل</span>
+    <h3>من المكوّنات للمنتج</h3>
+    <p>مثال: كريم تفتيح «أيمن» مصنوع من نبات العرقسوس وحمض الأسكوربيك. الإطار الأول فيه المكوّنين، والأخير فيه علبة الكريم، والبرومبت بيحوّل الأول للتاني.</p>
+    <span class="en">Licorice plant + Ascorbic acid → Cream</span>
+    <div class="mini">
+     <svg viewBox="0 0 200 130"><rect width="200" height="130" fill="#f4efff"/><g stroke="#7a4b23" stroke-width="7" stroke-linecap="round"><line x1="40" y1="96" x2="96" y2="50"/><line x1="52" y1="104" x2="104" y2="66"/></g><circle cx="148" cy="70" r="26" fill="#ffcf3d"/><circle cx="148" cy="70" r="16" fill="none" stroke="#fff" stroke-width="3"/><g fill="#fff"><rect x="120" y="100" width="8" height="8"/><rect x="134" y="104" width="7" height="7"/><rect x="160" y="102" width="9" height="9"/></g></svg>
+     <i>←</i>
+     <svg viewBox="0 0 200 130"><rect width="200" height="130" fill="#f4efff"/><rect x="62" y="40" width="76" height="20" rx="6" fill="#8b4dff"/><rect x="58" y="58" width="84" height="54" rx="10" fill="#fff" stroke="#c9b3ff" stroke-width="3"/><rect x="74" y="74" width="52" height="10" rx="3" fill="#8b4dff"/><rect x="82" y="90" width="36" height="7" rx="3" fill="#ffcf3d"/></svg>
+    </div>
+    <div class="pr"><header>برومبت الحركة <button type="button" class="cp">انسخ</button></header>
+<pre>Use the first image as the first frame and the second image as the last frame.
+One continuous 10-second macro shot on white marble. The licorice roots and the
+vitamin C crystals lift and swirl together, melt into a smooth golden-white cream
+that spirals in the air, then pours and settles into the jar, and the lid closes,
+landing exactly on the last frame. Soft clean beauty lighting.
+Sound: soft whoosh, liquid swirl, a gentle lid click. No music, no text.</pre></div>
+   </div>
+
+   <!-- C zoom -->
+   <div class="card">
+    <span class="tag">تقريب</span>
+    <h3>التقريب على الأهرامات</h3>
+    <p>الإطار الأول لقطة جوية بالدرون للأهرامات، والأخير لقطة من تحت عند قاعدة الهرم. البرومبت بيطلب حركة تقريب واحدة متصلة.</p>
+    <div class="mini">
+     <svg viewBox="0 0 200 130"><rect width="200" height="130" fill="#c9b3ff"/><rect y="88" width="200" height="42" fill="#e8c38a"/><polygon points="40,92 70,64 100,92" fill="#c99a52"/><polygon points="90,92 124,58 158,92" fill="#b78640"/><polygon points="150,92 168,74 186,92" fill="#c99a52"/></svg>
+     <i>←</i>
+     <svg viewBox="0 0 200 130"><rect width="200" height="130" fill="#c9b3ff"/><polygon points="10,130 120,8 200,90 200,130" fill="#b78640"/><g stroke="#8a5f28" stroke-width="2"><line x1="40" y1="100" x2="200" y2="100"/><line x1="70" y1="70" x2="200" y2="70"/><line x1="96" y1="40" x2="160" y2="40"/></g><circle cx="40" cy="116" r="5" fill="#160c2e"/></svg>
+    </div>
+    <div class="pr"><header>برومبت الحركة <button type="button" class="cp">انسخ</button></header>
+<pre>Use the first image as the first frame and the second image as the last frame.
+One continuous 10-second drone shot. Start high above the Giza pyramids at golden hour,
+then descend smoothly and push forward toward the Great Pyramid, passing over the sand,
+until the camera reaches its base and tilts up to the massive stones,
+ending exactly on the last frame. No cuts.
+Sound: wind, a soft rising whoosh, desert ambience. No music, no text.</pre></div>
+   </div>
+
+   <!-- D logo animation -->
+   <div class="card">
+    <span class="tag">تحريك لوجو</span>
+    <h3>لوجو طالع من دوامة مية</h3>
+    <p>مثال: لوجو قناة الجزيرة. الإطار الأول مية هادية وسما صافية، والأخير اللوجو بعد ما طلع من دوامة جوه المية. وتقدر تطبّقها على لوجو مشروعك.</p>
+    <div class="mini">
+     <svg viewBox="0 0 200 130"><rect width="200" height="130" fill="#c9b3ff"/><rect y="70" width="200" height="60" fill="#2f6fd6"/><g stroke="#e3efff" stroke-width="3" fill="none"><path d="M10 88q20-6 40 0t40 0"/><path d="M100 104q20-6 40 0t40 0"/></g></svg>
+     <i>←</i>
+     <svg viewBox="0 0 200 130"><rect width="200" height="130" fill="#c9b3ff"/><rect y="70" width="200" height="60" fill="#2f6fd6"/><g stroke="#e3efff" stroke-width="3" fill="none"><ellipse cx="100" cy="98" rx="70" ry="16"/><ellipse cx="100" cy="98" rx="42" ry="9"/></g><circle cx="100" cy="54" r="30" fill="#ffcf3d"/><circle cx="100" cy="54" r="16" fill="none" stroke="#fff" stroke-width="5"/></svg>
+    </div>
+    <div class="pr"><header>برومبت الحركة <button type="button" class="cp">انسخ</button></header>
+<pre>Use the first image as the first frame and the second image as the last frame.
+One continuous 8-second shot. The calm water surface under a clear sky starts to spin
+into a deep whirlpool, sparkling spray rises, and the golden logo emerges from
+the center of the vortex, rotating slowly, water dripping from its edges,
+until it settles exactly as in the last frame. Cinematic, photoreal.
+Sound: water swirl building up, a deep whoosh, a shimmering hit. No music, no text.</pre></div>
+   </div>
+  </div>
+  <div class="tip"><b>ملاحظة:</b> أسماء الماركات هنا أمثلة للشرح في المحاضرة. لو هتنشر الفيديو لعميل أو لمشروعك، استخدم اللوجو والمنتج بتوعك انت.</div>
+ </div>
+</section>
+
+<!-- ============ 7. LONG VIDEOS ============ -->
+<style>
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:24px 0}
+.chain div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:800;text-align:center}
+.chain div small{display:block;color:var(--mut);font-weight:600;font-size:13px}
+.chain b{color:var(--y);font-size:24px}
+.sk{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.sk .card{border-top:6px solid var(--y)}
+.btn{display:inline-flex;align-items:center;min-height:46px;background:var(--y);color:var(--bg);font-weight:800;text-decoration:none;border-radius:12px;padding:0 20px;margin-top:8px}
+.btn:focus-visible{outline:3px solid var(--l)}
+</style>
+<section id="long">
+ <div class="w">
+  <span class="tag">الأسلوب الخامس</span>
+  <h2 class="eh">Long Videos with Claude Skills</h2>
+  <span class="ar-sub">الفيديوهات الطويلة بالمهارات الجاهزة</span>
+  <p class="lead" style="margin-top:14px">بدل ما تكتب كل مشهد من الصفر، المهارة بتشتغل كمخرج معاك: بتسألك، وبتكتب القصة، وبتقسّمها لمشاهد، وبتديك برومبت جاهز لكل مشهد. وتقنية الإطار الأول والأخير بتخلّي المشاهد تتوصل ببعض كأنها لقطة واحدة طويلة.</p>
+  <div class="chain">
+   <div>مشهد ١<small>آخر إطار = أ</small></div><b>←</b>
+   <div>مشهد ٢<small>يبدأ من أ وينتهي بـ ب</small></div><b>←</b>
+   <div>مشهد ٣<small>يبدأ من ب وينتهي بـ ج</small></div><b>←</b>
+   <div>مشهد ٤<small>يبدأ من ج</small></div><b>=</b>
+   <div style="background:var(--p);border-color:var(--p)">فيديو طويل متصل<small style="color:#efe6ff">من غير قطع</small></div>
+  </div>
+  <div class="sk">
+   <div class="card">
+    <h3>مهارة بناء برومبتات الفيديو</h3>
+    <span class="en">Video Prompt Builder</span>
+    <ul>
+     <li>بتعمل معاك مقابلة: الفكرة، والجمهور، والمنصة، وعدد المشاهد</li>
+     <li>بتكتب قصة مشوّقة لأي نوع فيديو: وجهة نظر، سينمائي، كرتون، راوي، أو حوار</li>
+     <li>بتجهّز الشخصيات والأماكن الثابتة</li>
+     <li>بتديك لكل مشهد: برومبت صورة، وبرومبت حركة متوقّت، وبرومبت صوت</li>
+    </ul>
+    <a class="btn" href="https://drive.google.com/file/d/1TXsSzZnJcwHBH21Hzkh_P6O5JC2Y-yTs/view?usp=drivesdk" target="_blank" rel="noopener">حمّل المهارة</a>
+   </div>
+   <div class="card">
+    <h3>مهارة الإطار الأول والأخير</h3>
+    <span class="en">First-Last-Frame Video</span>
+    <ul>
+     <li>بتشتغل كمخرج سينمائي: مقابلة، ثم قصة، ثم الشخصيات والأماكن</li>
+     <li>بتعمل سلسلة إطارات: آخر إطار في كل مشهد هو أول إطار في اللي بعده</li>
+     <li>بتديك حركة متوقّتة، وتعليق صوتي، ومؤثرات صوتية، من غير موسيقى</li>
+     <li>النتيجة فيديو طويل كأنه لقطة واحدة متصلة</li>
+    </ul>
+    <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=17vv9ikhQULkxBfcAf2p3enEXUafQyyWT" target="_blank" rel="noopener">حمّل المهارة</a>
+   </div>
+  </div>
+  <div class="tip"><b>إزاي تستخدمها:</b> حمّل ملف المهارة، وضيفه في كلود من قسم المهارات، وبعدين اكتب فكرتك وسيب المهارة تسألك وتجهّز معاك كل حاجة.</div>
+ </div>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<style>
+.end{background:var(--p);text-align:center;padding:64px 0}
+.end h2{color:#fff}
+.end img{width:150px;height:150px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 22px;border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.end p{margin:0 auto 1em;color:#f1e9ff;font-size:19px}
+footer{padding:26px 0;text-align:center;color:var(--mut);font-size:15px}
+</style>
+<section class="end">
+ <div class="w">
+  <img src="data:image/jpeg;base64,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" alt="شعار أكاديمية Ai Smart">
+  <h2>الأداة بتنفّذ… والمخرج هو انت</h2>
+  <p>الذكاء الاصطناعي بيسرّعك ويساعدك تكتب وتحرّك، لكن الفكرة والذوق والمراجعة واللمسة الأخيرة لازم تكون ليك.</p>
+  <p><b>د. أيمن القاضي</b> · أكاديمية Ai Smart</p>
+ </div>
+</section>
+<footer>© أكاديمية Ai Smart · محاضرة صناعة الفيديو بالذكاء الاصطناعي</footer>
+
+<script>
+{
+ document.querySelectorAll('.cp').forEach(b=>{
+  b.addEventListener('click',async()=>{
+   const t=b.closest('.pr').querySelector('pre').innerText;
+   try{await navigator.clipboard.writeText(t);b.textContent='اتنسخ ✓'}
+   catch(e){const r=document.createRange();r.selectNodeContents(b.closest('.pr').querySelector('pre'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='اضغط Ctrl+C'}
+   setTimeout(()=>b.textContent='انسخ',1800);
+  });
+ });
+}
+</script>
+</body>
+</html>
